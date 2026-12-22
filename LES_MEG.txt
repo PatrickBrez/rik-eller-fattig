@@ -1,0 +1,25 @@
+RIK ELLER FATTIG? – Higher or Lower
+
+Dette er en statisk nettside med 50 profiler.
+
+Slik spiller du
+- Venstre kjendis vises med et anslag på formuen.
+- Gjett om personen til høyre har høyere eller lavere formue.
+- Riktig svar øker rekken. Feil svar avslutter spillet.
+- Rekorden lagres lokalt i nettleseren på enheten din.
+
+Bilder
+- Spillet forsøker først å hente portrett fra personens eksakte Wikipedia-side via Wikipedias API.
+- Når bildet ligger på Wikimedia Commons, forsøker spillet å hente fotograf/kreditering og lisensnavn via Commons API.
+- Bildekrediteringen under portrettet lenker til kildesiden.
+- Hvis API-bildet ikke finnes, prøves en eldre, kuratert bildeadresse. Hvis den også feiler, vises «Bilde ikke tilgjengelig».
+- Bilder krever internett. Ikke alle 50 profilene har nødvendigvis et egnet bilde. Kontroller lisensvilkår før kommersiell bruk.
+
+Datakvalitet
+Formuestallene er offentlige estimater, ikke bekreftede bankinnskudd. Kildene varierer mellom Kapital/Finansavisen, Forbes, Bloomberg og Celebrity Net Worth. Tallene er avrundet, noen USD-beløp er omregnet grovt til NOK, og metodene er ikke alltid direkte sammenlignbare. Særlig kjendisestimater fra tredjepart bør leses som grove anslag. Daterte tall bør oppdateres jevnlig.
+
+Lokal testing
+Dobbeltklikk index.html for å åpne spillet. Bruk helst Chrome, Edge, Firefox eller Safari med internettforbindelse. Hvis nettleseren blokkerer API-kall fra en lokal fil, test nettsiden via GitHub Pages etter publisering.
+
+Publisering
+Se PUBLISERINGSGUIDE.txt for trinnvis oppskrift på GitHub Pages.

@@ -1,0 +1,33 @@
+SLIK GJØR DU RIK ELLER FATTIG? OFFENTLIG MED GITHUB PAGES
+
+Dette er gratis for et offentlig GitHub-repository. Du trenger en GitHub-konto.
+
+1. Gå til https://github.com/ og velg Sign up. Lag en konto og bekreft e-postadressen.
+2. Når du er logget inn, trykk på + øverst til høyre og velg New repository.
+3. Skriv et repository-navn, for eksempel rik-eller-fattig. Velg Public. Kryss gjerne av for Add a README file. Trykk Create repository.
+4. Inne i repoet trykker du Add file og deretter Upload files.
+5. Åpne ZIP-filen du lastet ned fra ChatGPT på PC-en. Gå inn i mappen rik_eller_fattig.
+6. Dra filene index.html, LES_MEG.txt og PUBLISERINGSGUIDE.txt inn i GitHubs opplastingsfelt. Viktig: index.html må ligge helt øverst i repositoryet, ikke inne i en ekstra undermappe.
+7. Skriv en melding som «Publiser første versjon» nederst og trykk Commit changes.
+8. Gå til Settings i repositoryet. I venstremenyen under Code and automation velger du Pages.
+9. Under Build and deployment velger du Source: Deploy from a branch.
+10. Under Branch velger du main og mappen /(root). Trykk Save.
+11. Vent noen minutter. Oppdater Settings → Pages. Der skal det dukke opp en lenke, vanligvis https://DITT-BRUKERNAVN.github.io/rik-eller-fattig/ . Trykk Visit site. Første publisering kan ta opptil 10 minutter.
+
+VIKTIG
+- Ikke last opp bare ZIP-filen. Pakk den ut først og last opp filene som ligger inni prosjektmappen.
+- index.html må ligge i roten av repositoryet.
+- Repositoryet må være Public for gratis GitHub Pages på GitHub Free.
+- Alt som publiseres blir offentlig tilgjengelig. Ikke legg inn passord, private opplysninger eller API-nøkler. Denne nettsiden trenger ingen API-nøkkel.
+- Når du senere får en ny index.html, åpner du repositoryet, velger Add file → Upload files, laster opp den nye filen og bekrefter Commit changes. Hvis GitHub spør om overskriving, bekreft.
+- Endringer kan bruke noen minutter på å vises. Prøv hard refresh (Ctrl+F5) hvis du fortsatt ser gammel versjon.
+
+TEST ETTER PUBLISERING
+1. Åpne nettsiden på PC og mobil.
+2. Trykk Start spill. Kontroller at begge portrettene lastes.
+3. Gjennomfør både et riktig og et feil svar.
+4. Oppdater siden og kontroller at rekorden fortsatt vises på samme enhet/nettleser.
+5. Trykk på bildekrediteringen under hvert bilde for å se kilden.
+6. Hvis et bilde mangler, er det fordi Wikipedia/Commons ikke har et eksakt treff eller bildet ikke kan lastes. Det kan da legges inn et manuelt, lisensiert portrett i en senere versjon.
+
+Offisiell dokumentasjon: https://docs.github.com/en/pages/quickstart
